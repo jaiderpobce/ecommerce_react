@@ -38,7 +38,7 @@ function LoginForm() {
       <h2>Iniciar sesión</h2>
       <form onSubmit={handleLoginSubmit} noValidate>
         <div className="form-group">
-          <label htmlFor="username">Correo electrónico:</label>
+          <label htmlFor="username">Correo electrónicoo:</label>
           <input
             type="text"
             id="username"
